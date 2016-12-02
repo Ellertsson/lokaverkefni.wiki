@@ -1,0 +1,1 @@
+Verkefnið er vefsíða sem inniheldur 4 próf eitt fyrir Vefsíðu hönnun, Forritun, CNA og GSÖ. Síðan er gerð úr html, css og php. PHP hluti verkefnisins er gerður af mér(Benedikt) og pínu CSS. HTML og restin af CSS er gert af Kristjáni.
